@@ -3,6 +3,8 @@
 盥 (たらい) で弾く、パリィ主体の剣戟。青髪のメイド「ディープシーク」が、三段階の一騎打ちをする。グロック・ジェミニ・GPT・クロードの4人を順に倒す。
 C + SDL2 + OpenGL 3.3。画像・音声ファイルは要らず、実行ファイル1個で動く。公開用の説明は `README.md` (英語) と `README.zh-CN.md` (中国語)。
 
+**[itch.io でダウンロード](https://gloomydog-game.itch.io/big-fat-fish-jobs)**
+
 [![紹介動画を YouTube で見る](docs/trailer.webp)](https://www.youtube.com/watch?v=OxrS0gjF5FM)
 
 設定と記録は `~/.local/share/shionari-gl/config` (Windows は `%APPDATA%\shionari-gl\config`)。

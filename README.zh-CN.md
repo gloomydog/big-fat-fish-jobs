@@ -6,6 +6,8 @@
 
 以弹反为核心的类《只狼》3D 剑戟动作游戏。你是一位鲸鱼女仆，手持饭勺和银色水盆，依次挑战四位对手：Grok、Gemini、GPT 和 Claude。
 
+**[在 itch.io 下载](https://gloomydog-game.itch.io/big-fat-fish-jobs)**
+
 [![在 YouTube 观看宣传视频](docs/trailer.zh.webp)](https://www.youtube.com/watch?v=EMsYsyQQp2o)
 
 - **靠弹反取胜。** 刀刃闪出黄光的瞬间，用水盆弹开攻击。打崩对手的架势后施展终结技，成功三次即可获胜。

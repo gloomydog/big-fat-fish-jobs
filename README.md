@@ -6,6 +6,8 @@
 
 A Sekiro-like 3D sword-fighting game built around parrying. You are a whale maid armed with a rice paddle and a silver washtub, and four bosses stand in your way: Grok, Gemini, GPT and Claude.
 
+**[Download on itch.io](https://gloomydog-game.itch.io/big-fat-fish-jobs)**
+
 [![Watch the trailer on YouTube](docs/trailer.webp)](https://www.youtube.com/watch?v=OxrS0gjF5FM)
 
 - **Parry to win.** Deflect a blow with the washtub just as the blade flashes yellow. Break the enemy's posture, then finish them off. Three finishers win the duel.
