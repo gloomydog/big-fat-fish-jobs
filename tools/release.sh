@@ -6,7 +6,7 @@ cd "$(dirname "$0")/.."; R=$PWD; V=$(sed -n 's/^pkgver=//p' PKGBUILD); N=big-fat
 SDLV=2.32.10; SDLSUM=83a5d74012311edc3c0d40ea6faecbe57ad692aa033fa5dc273cc937e3938ff2
 image(){ podman build -q -t "bff-$1" -f "tools/Containerfile.$1" tools >/dev/null; }
 # 作業は写しの上で行い、手元の木を汚さない
-copy(){ rm -rf "$1"; mkdir -p "$1"; cp -r Makefile PKGBUILD assets src src3 srcgl tools "$1"; }
+copy(){ rm -rf "$1"; mkdir -p "$1"; cp -r Makefile PKGBUILD LICENSE assets src src3 srcgl tools "$1"; }
 arch(){ d=$(mktemp -d); copy "$d/a"; image arch
   podman run --rm -v "$d/a:/w" -w /w bff-arch sh -euc '
     useradd -m b; cp -r /w /home/b/w; chown -R b /home/b/w
@@ -16,7 +16,7 @@ deb(){ d=$(mktemp -d); copy "$d/a"; image debian
   podman run --rm -v "$d/a:/w" -w /w bff-debian sh -euc '
     make -s -j"$(nproc)" shionari-gl; p=/w/pkg; make -s DESTDIR=$p PREFIX=/usr install; strip $p/usr/bin/shionari-gl; mv $p/usr/bin $p/usr/games
     D=$p/usr/share/doc/'$N'; mkdir -p $D $p/DEBIAN debian
-    { echo "Upstream: https://github.com/gloomydog/'$N'"; echo; echo "== PixelMplus12 (M+ BITMAP FONTS) =="; cat tools/FONT_LICENSE; echo; echo "== Fusion Pixel Font =="; cat tools/FONT_LICENSE_FUSION_PIXEL; } >$D/copyright
+    { echo "Upstream: https://github.com/gloomydog/'$N'"; echo; cat LICENSE; echo; echo "== PixelMplus12 (M+ BITMAP FONTS) =="; cat tools/FONT_LICENSE; echo; echo "== Fusion Pixel Font =="; cat tools/FONT_LICENSE_FUSION_PIXEL; } >$D/copyright
     echo "Source: '$N'" >debian/control; deps=$(dpkg-shlibdeps -O $p/usr/games/shionari-gl 2>/dev/null | sed "s/^shlibs:Depends=//")
     cat >$p/DEBIAN/control <<X
 Package: '$N'
@@ -46,7 +46,7 @@ win(){ d=$(mktemp -d); copy "$d/a"; image debian; c=${XDG_CACHE_HOME:-$HOME/.cac
   echo "$SDLSUM  $c/$f" | sha256sum -c --quiet; mkdir "$d/sdl"; tar xf "$c/$f" -C "$d/sdl"
   podman run --rm -v "$d/a:/w" -v "$d/sdl/SDL2-$SDLV:/sdl:ro" -w /w bff-debian sh -c 'make -s -j"$(nproc)" win SDL2WIN=/sdl/x86_64-w64-mingw32'
   sign "$d/a"
-  o="$d/$N-$V"; mkdir "$o"; cp "$d/a/shionari-gl.exe" "$d/sdl/SDL2-$SDLV/x86_64-w64-mingw32/bin/SDL2.dll" "$o"; cp "$d/sdl/SDL2-$SDLV/LICENSE.txt" "$o/LICENSE-SDL2.txt"; cp tools/FONT_LICENSE "$o/LICENSE-PixelMplus.txt"; cp tools/FONT_LICENSE_FUSION_PIXEL "$o/LICENSE-FusionPixel.txt"
+  o="$d/$N-$V"; mkdir "$o"; cp "$d/a/shionari-gl.exe" "$d/sdl/SDL2-$SDLV/x86_64-w64-mingw32/bin/SDL2.dll" "$o"; cp "$d/sdl/SDL2-$SDLV/LICENSE.txt" "$o/LICENSE-SDL2.txt"; cp LICENSE "$o/LICENSE.txt"; cp tools/FONT_LICENSE "$o/LICENSE-PixelMplus.txt"; cp tools/FONT_LICENSE_FUSION_PIXEL "$o/LICENSE-FusionPixel.txt"
   z="$R/dist/$N-$V-windows-x64.zip"; rm -f "$z"; (cd "$d" && python3 -m zipfile -c "$z" "$N-$V"); rm -rf "$d"; }
 [ $# -gt 0 ] || set -- arch deb win
 for t in "$@"; do "$t"; done; ls -l dist

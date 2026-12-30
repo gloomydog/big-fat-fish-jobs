@@ -236,3 +236,7 @@ Arch では `makepkg -si` でパッケージとして入る。配布物 (Arch・
 | `make testgl` | 描画まで含めてメモリの検査つきで乱打する。壊れた設定ファイルも読ませる。画面 (OpenGL 3.3) が要る |
 | `FOE=2 ./tests/bot3 rules` | 相手を1人に絞る (0 クロード、1 ジェミニ、2 GPT、3 グロック)。`make test` の後に使う |
 | `make shot` | 画面を撮る `tests/shotgl` を作る。描画時間、刃の届く距離、前の版の設定が読めるかも調べる。相手は `FOE=`、言葉は `SLANG=` (0 英語、1 中国語、2 日本語) で選ぶ。`ui` で全ての画面を撮る |
+
+## ライセンス
+
+コード・3Dモデル・絵は [MIT](LICENSE)。同梱の字体はそれぞれのライセンス (`tools/FONT_LICENSE`、`tools/FONT_LICENSE_FUSION_PIXEL`) に従う。

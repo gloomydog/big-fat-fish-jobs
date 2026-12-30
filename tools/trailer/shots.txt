@@ -1,0 +1,17 @@
+# 名前 小節数 引数 (曲は 162bpm、1小節 = 88.9 コマ)
+00intro 3 foe=3 ph=0 intro=1 from=8 nohud=1 cine=1 yaw=1.35 spin=-0.3 dist=265 zoom=-25 high=40 hor=150
+01grok 2 foe=3 ph=0 mv=7 gap=100 from=26
+02gemini 3 foe=1 ph=2 mv=12 gap=100 from=16 run=1 cine=1 yaw=1.15 spin=-0.7 dist=205 zoom=-35 high=42 hor=145 nohud=1
+03gpt 3 foe=2 ph=2 mv=16 gap=140 from=26 run=2
+04sweep 1 foe=3 ph=0 mv=4 gap=100 from=8
+05claw 2 foe=2 ph=2 mv=17 gap=150 from=6 run=2
+06dragon 2 foe=2 ph=2 mv=15 gap=180 from=50 run=2
+07axe 3 foe=3 ph=2 mv=18 gap=140 from=40
+08petal 2 foe=0 ph=2 mv=25 gap=160 from=40 run=3
+09clones 3 foe=0 ph=2 mv=34 gap=110 from=40 run=3 tri=1 cine=1 yaw=0.9 spin=0.5 dist=290 zoom=-20 high=66 hor=172 nohud=1
+10gale 1 foe=3 ph=2 mv=21 gap=170 from=50
+11wire 1 foe=1 ph=2 mv=18 gap=150 from=20 run=1
+12stars 1 foe=1 ph=2 mv=17 gap=150 from=150 run=1
+13final 2 foe=0 ph=2 mv=29 gap=110 bhp=0.08 post=70 bat=60 life=1 tri=1 from=0 run=3
+13kill 2 foe=0 ph=2 mv=29 gap=110 bhp=0.08 post=70 bat=60 life=1 tri=1 from=178 run=3 cine=1 yaw=1.0 spin=0.7 dist=205 zoom=-60 high=44 hor=150 nohud=1
+14title 4 title=1 clock=60

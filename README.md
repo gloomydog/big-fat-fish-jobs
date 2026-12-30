@@ -101,6 +101,10 @@ make -j && ./shionari-gl
 | `tools/` | Scripts that pack the models, title art and fonts |
 | `tests/` | Automated fights and rendering checks |
 
+## License
+
+[MIT](LICENSE), covering the code, the 3D models and the artwork. The bundled fonts keep their own licenses, listed below.
+
 ## Credits
 
 - Fonts: [M+ BITMAP FONTS](tools/FONT_LICENSE) (PixelMplus12) and [Fusion Pixel Font](tools/FONT_LICENSE_FUSION_PIXEL) (SIL OFL 1.1)

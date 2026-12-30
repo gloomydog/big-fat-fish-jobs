@@ -15,3 +15,6 @@ __pycache__/
 *.pkg.tar.zst
 # Blender の自動控え
 *.blend[0-9]*
+/tools/trailer/sim
+/tools/trailer/shoot
+/tools/trailer/brain.h

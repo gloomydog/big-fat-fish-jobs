@@ -101,6 +101,10 @@ make -j && ./shionari-gl
 | `tools/` | 打包模型、标题画和字体的脚本 |
 | `tests/` | 自动对战与渲染检查 |
 
+## 许可证
+
+代码、3D 模型和美术素材均采用 [MIT 许可证](LICENSE)。内附字体沿用各自的许可证，见下方。
+
 ## 致谢
 
 - 字体：[M+ BITMAP FONTS](tools/FONT_LICENSE) (PixelMplus12) 和 [Fusion Pixel Font](tools/FONT_LICENSE_FUSION_PIXEL) (SIL OFL 1.1)
