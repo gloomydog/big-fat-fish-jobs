@@ -6,7 +6,7 @@
 
 以弹反为核心的类《只狼》3D 剑戟动作游戏。你是一位鲸鱼女仆，手持饭勺和银色水盆，依次挑战四位对手：Grok、Gemini、GPT 和 Claude。
 
-[![在 YouTube 观看宣传视频](docs/trailer.webp)](https://www.youtube.com/watch?v=OxrS0gjF5FM)
+[![在 YouTube 观看宣传视频](docs/trailer.zh.webp)](https://www.youtube.com/watch?v=EMsYsyQQp2o)
 
 - **靠弹反取胜。** 刀刃闪出黄光的瞬间，用水盆弹开攻击。打崩对手的架势后施展终结技，成功三次即可获胜。
 - **红色的“危”招式无法防御。** 遇到突刺就迎面闪避将其看破，遇到扫腿就跳起，遇到擒抱就闪开。
