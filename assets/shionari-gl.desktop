@@ -1,0 +1,11 @@
+[Desktop Entry]
+Type=Application
+Name=The Big Fat Fish's Odd Jobs
+Name[ja]=大肥魚のお仕事
+Name[zh_CN]=大肥鱼的杂活
+Comment=A 3D sword-fighting game about parrying with a silver washtub
+Comment[ja]=銀の盥で弾く、パリィ主体の3D剣戟
+Comment[zh_CN]=以银盆弹反为主的3D剑戟游戏
+Exec=shionari-gl
+Icon=shionari-gl
+Categories=Game;ActionGame;

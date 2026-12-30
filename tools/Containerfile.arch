@@ -1,0 +1,2 @@
+FROM docker.io/library/archlinux:base-devel
+RUN pacman -Syu --noconfirm --needed sdl2-compat mesa libglvnd >/dev/null

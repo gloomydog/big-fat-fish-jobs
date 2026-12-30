@@ -1,0 +1,17 @@
+# ビルドしたもの
+/build/
+/build-win/
+/shionari-gl
+/shionari-gl.exe
+/tests/bot3
+/tests/fuzz3
+/tests/fuzzgl
+/tests/shotgl
+*.o
+__pycache__/
+# 配布物 (tools/release.sh)
+/dist/
+/pkg/
+*.pkg.tar.zst
+# Blender の自動控え
+*.blend[0-9]*
